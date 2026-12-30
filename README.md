@@ -1,4 +1,4 @@
-# RomeoMSA — Microsoft Account Security Toolkit
+# RomeoMSA — Microsoft Account Security Toolkit [Discontinued]
 
 Microsoft account securing automation for Discord. Request-based, headless — no Selenium or Playwright. Built-in SMTP server, web dashboard, and autobuy flow.
 
